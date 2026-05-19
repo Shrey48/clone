@@ -1,0 +1,17 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "TrainSplit",
+  "type": "object",
+  "properties": {
+    "train_idx": {
+      "type": "array"
+    },
+    "valid_idx": {
+      "type": "array"
+    }
+  },
+  "required": [
+    "train_idx",
+    "valid_idx"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "plan_id": "plan-1641",
+  "query": "How do I calibrate the sensor according to the manual?",
+  "intent": "knowledge_retrieval",
+  "triples": [
+    {
+      "from": "qa-agent",
+      "op": "seq",
+      "to": "rag-agent"
+    },
+    {
+      "from": "rag-agent",
+      "op": "seq",
+      "to": "response-agent"
+    }
+  ],
+  "metadata": {
+    "total_agents": 3,
+    "total_triples": 2,
+    "operator_counts": {
+      "seq": 2
+    },
+    "max_parallelism": 0,
+    "estimated_latency_ms": 1500,
+    "estimated_cost": 0.07
+  }
+}

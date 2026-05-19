@@ -1,0 +1,17 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "FrameWithTargets",
+  "type": "object",
+  "properties": {
+    "X": {
+      "type": "array"
+    },
+    "y_next": {
+      "type": "array"
+    }
+  },
+  "required": [
+    "X",
+    "y_next"
+  ]
+}

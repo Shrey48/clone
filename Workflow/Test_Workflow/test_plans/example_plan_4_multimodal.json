@@ -1,0 +1,63 @@
+{
+  "plan_id": "plan-1091",
+  "query": "Predict equipment failure based on all available data",
+  "intent": "forecasting",
+  "triples": [
+    {
+      "from": "qa-agent",
+      "op": "brn",
+      "to": "rag-agent"
+    },
+    {
+      "from": "qa-agent",
+      "op": "brn",
+      "to": "timeseries-agent"
+    },
+    {
+      "from": "rag-agent",
+      "op": "agg",
+      "to": "fusion-agent"
+    },
+    {
+      "from": "timeseries-agent",
+      "op": "agg",
+      "to": "fusion-agent"
+    },
+    {
+      "from": "fusion-agent",
+      "op": "brn",
+      "to": "foresight-agent"
+    },
+    {
+      "from": "fusion-agent",
+      "op": "brn",
+      "to": "predictx-agent"
+    },
+    {
+      "from": "foresight-agent",
+      "op": "agg",
+      "to": "response-agent"
+    },
+    {
+      "from": "predictx-agent",
+      "op": "agg",
+      "to": "response-agent"
+    },
+    {
+      "from": "fusion-agent",
+      "op": "agg",
+      "to": "response-agent"
+    }
+  ],
+  "metadata": {
+    "total_agents": 7,
+    "total_triples": 9,
+    "operator_counts": {
+      "brn": 4,
+      "agg": 5
+    },
+    "max_parallelism": 2,
+    "estimated_latency_ms": 4800,
+    "estimated_cost": 0.25
+  }
+}

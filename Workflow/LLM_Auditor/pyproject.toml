@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llm-auditor"
+version = "0.1.0"
+description = "Agentic framework sample: Resources -> Tools -> Agent with Primary/Secondary/Tertiary/Logs/EDS data flow"
+authors = [{ name = "Your Name", email = "you@example.com" }]
+readme = "README.md"
+requires-python = ">=3.9"
+
+dependencies = [
+  "pydantic>=2.4",
+  "typing-extensions>=4.7; python_version<'3.11'",
+  "tomli>=2.0; python_version<'3.11'"
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest",
+  "black",
+  "pip-tools"
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["Code*"]

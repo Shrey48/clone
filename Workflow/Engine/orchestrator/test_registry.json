@@ -1,0 +1,206 @@
+{
+  "agents": [
+    {
+      "id": "data-agent-001",
+      "name": "DataAgent",
+      "description": "Analyzes and summarizes datasets for insights.",
+      "version": "1.0.0",
+      "capabilities": [
+        "aggregation",
+        "trend detection",
+        "data validation"
+      ],
+      "tools": [
+        {
+          "name": "analyze_dataset",
+          "description": "Analyzes a dataset and returns key insights",
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "dataset": {
+                "type": "string",
+                "description": "Path or identifier of the dataset"
+              },
+              "metrics": {
+                "type": "array",
+                "description": "List of metrics to compute"
+              }
+            },
+            "required": ["dataset"]
+          }
+        },
+        {
+          "name": "aggregate_data",
+          "description": "Aggregates data by specified dimensions",
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "data": {
+                "type": "array",
+                "description": "Data to aggregate"
+              },
+              "dimension": {
+                "type": "string",
+                "description": "Aggregation dimension"
+              }
+            },
+            "required": ["data", "dimension"]
+          }
+        }
+      ],
+      "protocol": ["a2a", "mcp"],
+      "endpoint": "http://localhost:8001",
+      "authentication": "bearer"
+    },
+    {
+      "id": "logic-agent-002",
+      "name": "LogicAgent",
+      "description": "Identifies relationships and logical dependencies between entities.",
+      "version": "1.0.0",
+      "capabilities": [
+        "reasoning",
+        "inference",
+        "dependency mapping"
+      ],
+      "tools": [
+        {
+          "name": "identify_relationships",
+          "description": "Identifies logical relationships between entities",
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "entity_a": {
+                "type": "string",
+                "description": "First entity"
+              },
+              "entity_b": {
+                "type": "string",
+                "description": "Second entity"
+              },
+              "context": {
+                "type": "string",
+                "description": "Context for relationship analysis"
+              }
+            },
+            "required": ["entity_a", "entity_b"]
+          }
+        },
+        {
+          "name": "infer_conclusions",
+          "description": "Infers conclusions based on given premises",
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "premises": {
+                "type": "array",
+                "description": "List of logical premises"
+              },
+              "rules": {
+                "type": "array",
+                "description": "Inference rules to apply"
+              }
+            },
+            "required": ["premises"]
+          }
+        }
+      ],
+      "protocol": ["a2a", "mcp"],
+      "endpoint": "http://localhost:8002",
+      "authentication": "bearer"
+    },
+    {
+      "id": "sequence-agent-003",
+      "name": "SequenceAgent",
+      "description": "Understands sequential or temporal ordering of events.",
+      "version": "1.0.0",
+      "capabilities": [
+        "timeline extraction",
+        "event sequencing",
+        "temporal reasoning"
+      ],
+      "tools": [
+        {
+          "name": "extract_timeline",
+          "description": "Extracts timeline from events",
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "events": {
+                "type": "array",
+                "description": "List of events with timestamps"
+              },
+              "granularity": {
+                "type": "string",
+                "enum": ["year", "month", "day", "hour"],
+                "description": "Timeline granularity"
+              }
+            },
+            "required": ["events"]
+          }
+        },
+        {
+          "name": "sequence_events",
+          "description": "Sequences events in temporal order",
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "unsorted_events": {
+                "type": "array",
+                "description": "Events to sequence"
+              },
+              "include_dependencies": {
+                "type": "boolean",
+                "description": "Whether to include causal dependencies"
+              }
+            },
+            "required": ["unsorted_events"]
+          }
+        }
+      ],
+      "protocol": ["a2a", "mcp"],
+      "endpoint": "http://localhost:8003",
+      "authentication": "bearer"
+    },
+    {
+      "id": "orchestrator-agent-004",
+      "name": "OrchestratorAgent",
+      "description": "Coordinates and orchestrates tasks across multiple agents.",
+      "version": "1.0.0",
+      "capabilities": [
+        "task coordination",
+        "workflow management",
+        "resource allocation"
+      ],
+      "tools": [
+        {
+          "name": "coordinate_agents",
+          "description": "Coordinates execution across multiple agents",
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "agents": {
+                "type": "array",
+                "description": "List of agents to coordinate"
+              },
+              "task": {
+                "type": "string",
+                "description": "Task to execute"
+              }
+            },
+            "required": ["agents", "task"]
+          }
+        }
+      ],
+      "protocol": ["a2a", "mcp"],
+      "endpoint": "http://localhost:8004",
+      "authentication": "bearer"
+    }
+  ],
+  "metadata": {
+    "version": "1.0.0",
+    "registry_type": "agent_registry",
+    "compatible_protocols": ["a2a", "mcp"],
+    "created_at": "2025-11-11",
+    "last_updated": "2025-11-11"
+  }
+}

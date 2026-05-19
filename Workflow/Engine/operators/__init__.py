@@ -1,0 +1,1 @@
+# Operators (enforce seq/brn/agg contracts)

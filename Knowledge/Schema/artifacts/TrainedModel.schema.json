@@ -1,0 +1,13 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "TrainedModel",
+  "type": "object",
+  "properties": {
+    "arch": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "arch"
+  ]
+}

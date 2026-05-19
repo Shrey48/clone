@@ -1,0 +1,47 @@
+# minimal DAG spec for the class handout / visualization
+workflow: Test_Workflow
+nodes:
+  - id: test_1
+    type: agent
+    label: Ingest & Preprocess
+
+  - id: test_2
+    type: agent
+    label: Topical Classify & Keywords
+
+  - id: test_3
+    type: agent
+    label: Sentence Reconstruction
+
+  - id: test_4
+    type: agent
+    label: Topic Ranking
+
+  - id: test_5
+    type: agent
+    label: Consolidation
+
+edges:
+  - from: test_1
+    to: test_2
+    op: seq
+    note: one-one
+
+  - from: test_2
+    to: test_3
+    op: brn
+    note: one-many (branch A)
+
+  - from: test_2
+    to: test_4
+    op: brn
+    note: one-many (branch B)
+
+  - from: [test_3, test_4]
+    to: test_5
+    op: agg
+    note: many-one
+
+policies:
+  retries: 0         # keep it simple for the demo
+  timeouts_sec: 0    # 0 = no timeout (classroom run)

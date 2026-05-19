@@ -1,0 +1,10 @@
+# ---- change only these two paths if needed ----
+INPUT_PATH: "./Data/Primary/*.txt"
+OUTPUT_DIR: "./Data/Outputs"
+
+
+# tiny knobs (keep defaults for class demo)
+MAX_CHUNK_SENTENCES: 3
+MAX_TOPICS: 5
+RECON_SENTENCES_PER_TOPIC: 2
+TARGET_SUMMARY_LEN: 220  # rough characters per paragraph

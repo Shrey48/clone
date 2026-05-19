@@ -1,0 +1,3 @@
+# This is a folder consisting of any protocols defined for the overall execution framework. These can also be defined in the models but are kept model agnostic to reflect the global protocols that would be needed to define in general. 
+
+## These can range from guardrails to keyword restrictions on texts (such as slurs, etc) to even customized usecase specific protocols like schematic definitons of outputs / inputs.

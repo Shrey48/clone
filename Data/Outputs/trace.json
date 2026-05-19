@@ -1,0 +1,31 @@
+{
+  "topic_order": [
+    "t5",
+    "t3",
+    "t1",
+    "t2",
+    "t4"
+  ],
+  "ranking": [
+    {
+      "topic_id": "t5",
+      "score": 1.0
+    },
+    {
+      "topic_id": "t3",
+      "score": 0.904
+    },
+    {
+      "topic_id": "t1",
+      "score": 0.835
+    },
+    {
+      "topic_id": "t2",
+      "score": 0.674
+    },
+    {
+      "topic_id": "t4",
+      "score": 0.602
+    }
+  ]
+}

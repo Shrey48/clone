@@ -1,0 +1,44 @@
+{
+  "plan_id": "plan-3334",
+  "query": "Inspect the equipment for defects",
+  "intent": "visual_inspection",
+  "triples": [
+    {
+      "from": "qa-agent",
+      "op": "brn",
+      "to": "rag-agent"
+    },
+    {
+      "from": "qa-agent",
+      "op": "brn",
+      "to": "vision-agent"
+    },
+    {
+      "from": "rag-agent",
+      "op": "agg",
+      "to": "fusion-agent"
+    },
+    {
+      "from": "vision-agent",
+      "op": "agg",
+      "to": "fusion-agent"
+    },
+    {
+      "from": "fusion-agent",
+      "op": "seq",
+      "to": "response-agent"
+    }
+  ],
+  "metadata": {
+    "total_agents": 5,
+    "total_triples": 5,
+    "operator_counts": {
+      "brn": 2,
+      "agg": 2,
+      "seq": 1
+    },
+    "max_parallelism": 2,
+    "estimated_latency_ms": 3300,
+    "estimated_cost": 0.16
+  }
+}

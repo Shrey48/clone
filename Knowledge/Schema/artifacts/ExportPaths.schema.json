@@ -1,0 +1,25 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ExportPaths",
+  "type": "object",
+  "properties": {
+    "preds_csv": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "weights_pth": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "metrics_json": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  }
+}

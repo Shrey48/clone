@@ -1,0 +1,3 @@
+csv_path: Data/Primary/FF_Data_New.csv
+feature_cols: ["I_R04_Gripper_Load", "I_R01_Gripper_Load"]
+label_col: "actual_state"

@@ -1,0 +1,37 @@
+{
+  "plan_id": "plan-0559",
+  "query": "Analyze sensor data for anomalies",
+  "intent": "timeseries_analysis",
+  "triples": [
+    {
+      "from": "qa-agent",
+      "op": "seq",
+      "to": "timeseries-agent"
+    },
+    {
+      "from": "timeseries-agent",
+      "op": "seq",
+      "to": "fusion-agent"
+    },
+    {
+      "from": "fusion-agent",
+      "op": "seq",
+      "to": "foresight-agent"
+    },
+    {
+      "from": "foresight-agent",
+      "op": "seq",
+      "to": "response-agent"
+    }
+  ],
+  "metadata": {
+    "total_agents": 5,
+    "total_triples": 4,
+    "operator_counts": {
+      "seq": 4
+    },
+    "max_parallelism": 0,
+    "estimated_latency_ms": 3300,
+    "estimated_cost": 0.18
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "PredictionsBatch",
+  "type": "object",
+  "properties": {
+    "y_true": {
+      "type": "array"
+    },
+    "y_pred": {
+      "type": "array"
+    },
+    "y_pred_state_int": {
+      "type": "array"
+    }
+  },
+  "required": [
+    "y_true",
+    "y_pred",
+    "y_pred_state_int"
+  ]
+}

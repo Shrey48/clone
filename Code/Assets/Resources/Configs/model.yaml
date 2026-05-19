@@ -1,0 +1,4 @@
+in_dim: 3
+hidden: 32
+out_dim: 3
+activation: relu
