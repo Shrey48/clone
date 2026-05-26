@@ -1,6 +1,8 @@
 # SAMVIT
 
-SAMVIT layer is split into three main sections - Code, Data and Knowledge. The applications that are built by using these sections are then organized in Workflow folder. The structure of this repo is as follow -
+This repository (SAMVIT) was cloned from and is built on the C3AN project. Attribution to the original C3AN project is retained where applicable. For the original project, see: https://github.com/<original>/C3AN
+
+C3AN layer is split into three main sections - Code, Data and Knowledge. The applications that are built by using these sections are then organized in Workflow folder. The structure of this repo is as follow -
 
 ## 📂 Repository Structure
 
